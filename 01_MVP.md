@@ -10,7 +10,7 @@ Open Quiz
 
 * button 4: "exit" exits quiz
 
-https://www.dropbox.com/s/7bu9pqdjps4jtmc/almost%20screen%201.png?dl=0
+* almost screen 1: https://www.dropbox.com/s/7bu9pqdjps4jtmc/almost%20screen%201.png?dl=0
 
 ### screen 2= question + 4 answer possibilities + arrow going forward + arrow going backwards + menu button
 
