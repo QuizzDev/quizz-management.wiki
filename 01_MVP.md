@@ -1,6 +1,6 @@
 # Open Quiz
 
-### screen 1= 3 buttons + logo
+### screen 1= 4 buttons + logo
 
 * button 1: "start" starts a new quiz with 50 random questions out of question pool
 
@@ -8,7 +8,7 @@
 
 * button 3: "about" shows short text about the app, the idea and about us (screen 3.1)
 
-* button 3: "exit" exits quiz
+* button 4: "exit" exits quiz
 
 
 ### screen 2= question + 4 answer possibilities + arrow going forward + arrow going backwards + menu button
