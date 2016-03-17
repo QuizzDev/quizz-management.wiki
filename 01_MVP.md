@@ -25,8 +25,8 @@ Open Quiz
 * almost screen 2: https://github.com/QuizzDev/quizz-management/blob/master/almost%20screen%202.1.png  
 
 * check if a given answer to questions is correct  
-if yes: show green (screen 2.1) * almost screen 2.1:  
-if no: show red    (screen 2.2) * almost screen 2.1: 
+if yes: show green (screen 2.1), almost screen 2.1: https://github.com/QuizzDev/quizz-management/blob/master/almost%20screen%202.2.png
+if no: show red    (screen 2.2), almost screen 2.2: 
 
 
 ### screen 3= statistics
