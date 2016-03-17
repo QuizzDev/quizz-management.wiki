@@ -4,9 +4,11 @@
 
 ## Statuses
 
-| Status | Description | Responsible
+We follow a simple Status model for our issues as explained here. Please be careful to use the right statuses for your issues and keep in mind that the assigne of a issue is always responsible for it.
+
+| Status | Description | Transition
 | --- | --- | --- |
-| STATUS_DRAFT |  |  |
+| STATUS_DRAFT | The ticket is just a draft. It is not ready for development, needs more specification and be accepted as ready to go by QuizzDevTeam member. | To TODO: The ticket is now defined and ready for estimation and/or development. |
 | STATUS_TODO |  |  |
 | STATUS_IN_PROGRESS |  |  |
 | STATUS_FEEDBACK |  |  |
