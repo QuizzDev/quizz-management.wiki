@@ -18,7 +18,7 @@
 * New queries are fast and use indexes?
 * Names of variables, methods, classes etc. understandable, readable and appropriate in the context
 * A migration is included for database schema changes
-* Unit / Integration / Acceptance tests are included?
+* Unit / Integration / Acceptance tests are included
 * Code is formatted properly (see: Formatter settings) 
 * No magic strings and numbers are used
 * No performance/complexity problems with the implemented algorithms
