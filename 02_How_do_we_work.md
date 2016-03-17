@@ -4,7 +4,13 @@
 
 ## Statuses
 
-
+| Status | Description | Responsible
+| --- | --- | --- |
+| STATUS_DRAFT |  |  |
+| STATUS_TODO |  |  |
+| STATUS_IN_PROGRESS |  |  |
+| STATUS_FEEDBACK |  |  |
+| STATUS_BLOCKED |  |  |
 
 # Git Flow Workflow
 
