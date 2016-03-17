@@ -1,4 +1,6 @@
-# Open Quiz
+![almost screen 1: make 4 buttons as described in wiki](https://www.dropbox.com/s/7bu9pqdjps4jtmc/almost%20screen%201.png?dl=0)# 
+
+Open Quiz
 
 ### screen 1= 4 buttons + logo
 
