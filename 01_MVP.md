@@ -9,13 +9,15 @@
 * button 3: exit Quiz
 
 
-### screen 2= question + 4 answer possibilities + arrow going forward + arrow going backwards
+### screen 2= question + 4 answer possibilities + arrow going forward + arrow going backwards + menu button
 
-* show question above and the 4 related answers below
+* show question above and the 4 related answers below as buttons
 
 * show arrows going one questions back or one question forward at bottom of screen
 
-* click on answer selects this answer possibility
+* show menu button between the arrows -> going back to screen 1
+
+* click on 1 answer button selects this answer possibility
 
 * check if a given answer to questions is correct
 
