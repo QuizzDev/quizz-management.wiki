@@ -2,11 +2,13 @@
 
 ### screen 1= 3 buttons + logo
 
-* button 1: start a new Quiz
+* button 1: "start" starts a new quiz with 50 random questions out of question pool
 
-* button 2: resume a started Quiz
+* button 2: "resume" resumes a started quiz
 
-* button 3: exit Quiz
+* button 3: "about" shows short text about the app, the idea and about us
+
+* button 3: "exit" exits quiz
 
 
 ### screen 2= question + 4 answer possibilities + arrow going forward + arrow going backwards + menu button
@@ -36,3 +38,7 @@ if no: show red
 * make each quiz with 50 random questions out of questions pool
 
 * count correct answers out of the 50 to give statistics in screen 3 (e.g. "37/50 correct answers")
+
+* one can only go forward (click on arrow forward) when answer is given (this assures that user hits screen 3 with statistics only if all questions have been answered)
+
+* one can always go backwards to look at previous questions + answers until question #1
