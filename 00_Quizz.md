@@ -13,8 +13,8 @@ quizz is actually a quiz for students in med school or in pharmacy school to lea
 * content was created by student in med school with no guarantee for correctness (but extensive research was conducted, still, content-bugs especially in the questions may still be present. once live: this is where feedback from community / users will be important. Do not use this app as source for treating anyone.)
 
 * more content then MVP is already provided, will be introduced in future releases:  
-- quiz configuration (e.g. how many questions, what difficulty, what topics, etc.).  
-- description of effect and active principle of drug agent (1-2 sentences), including main indications, main side effects, main contra indications.  
-- biological target structures with description/explanation and associated effect drugs (>130, e.g. "NMDA receptor").  
-- difficulties of questions, pertinence of questions and of drug agent, etc.  
+-quiz configuration (e.g. how many questions, what difficulty, what topics, etc.).  
+-description of effect and active principle of drug agent (1-2 sentences), including main indications, main side effects, main contra indications.  
+-biological target structures with description/explanation and associated effect drugs (>130, e.g. "NMDA receptor").  
+-difficulties of questions, pertinence of questions and of drug agent, etc.  
 
