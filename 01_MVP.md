@@ -4,9 +4,9 @@
 
 * button 1: "start" starts a new quiz with 50 random questions out of question pool
 
-* button 2: "resume" resumes a started quiz
+* button 2: "resume" resumes a started quiz (goes to screen 2 of last unanswered question)
 
-* button 3: "about" shows short text about the app, the idea and about us
+* button 3: "about" shows short text about the app, the idea and about us (screen 3.1)
 
 * button 3: "exit" exits quiz
 
