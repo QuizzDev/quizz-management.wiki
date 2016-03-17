@@ -22,8 +22,8 @@
 * click on 1 answer button selects this answer possibility
 
 * check if a given answer to questions is correct  
-if yes: show green  
-if no: show red
+if yes: show green (screen 2.1)  
+if no: show red    (screen 2.2)  
 
 
 ### screen 3= statistics
