@@ -1,5 +1,7 @@
 quizz is actually a quiz for students in med school or in pharmacy school to learn drug names and their effect:
 
+* the goal is a small, free and easy and offline usable app 
+
 * multiple choice with 4 answer possibilities
 
 * we use the active component names for the drug agent not trade names (e.g. we use "Clopidogrel" not "Plavix") 
