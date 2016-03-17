@@ -45,3 +45,5 @@ if no: show red    (screen 2.2), almost screen 2.2: https://github.com/QuizzDev/
 * one can only go forward (click on arrow forward) when answer is given (this assures that user hits screen 3 with statistics only if all questions have been answered)
 
 * one can always go backwards to look at previous questions + answers until question #1
+
+* for MVP ignore everything on the pictures that are not mentioned or described in this wiki (therefore called "almost screen x")
