@@ -18,6 +18,8 @@ Open Quiz
 
 * show question above and the 4 related answers below as buttons
 
+* show question number inside single quiz (e.g. 31/50) for the 31st question of the 50 total question
+
 * show arrows going one questions back or one question forward at bottom of screen
 
 * show menu button at the bottom between the arrows -> going back to screen 1
