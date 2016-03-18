@@ -27,13 +27,18 @@ Open Quiz
 * click on 1 answer button selects this answer possibility
 
 * almost screen 2: 
+
 [[https://github.com/QuizzDev/quizz-management/blob/master/almost%20screen%202.png]]    
 
 * check if a given answer to questions is correct  
 if yes: show green (screen 2.1), almost screen 2.1: 
-[[https://github.com/QuizzDev/quizz-management/blob/master/almost%20screen%202.1.png]]    
+
+[[https://github.com/QuizzDev/quizz-management/blob/master/almost%20screen%202.1.png]] 
+   
 if no: show red    (screen 2.2), almost screen 2.2: 
+
 [[https://github.com/QuizzDev/quizz-management/blob/master/almost%20screen%202.2.png]]    
+
 
 
 ### screen 3= statistics
