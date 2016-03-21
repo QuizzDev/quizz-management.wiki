@@ -8,7 +8,7 @@ Open Quiz
 
 * button 3: "about" shows short text about the app, the idea and about us (screen 1.1)
 
-* button 4: "exit" exits quiz
+(* button 4: "exit" exits quiz)
 
 * almost screen 1: 
 
