@@ -2,7 +2,17 @@
 
 ## Labels
 
-## Statuses
+### Types
+
+| Type | Description 
+| --- | --- |
+| epic |  |
+| feature |  |
+| bug |  |
+| it task |  |
+| managment task |  |
+
+### Statuses
 
 We follow a simple Status model for our issues as explained here. Please be careful to use the right statuses for your issues and keep in mind that the assigne of a issue is always responsible for it.
 
