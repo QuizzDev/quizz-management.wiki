@@ -1,6 +1,6 @@
 quizz is actually a quiz for students in med school or in pharmacy school to learn drug names and their effect:
 
-* the goal is a small, free and easy and offline usable app (first version only in English)
+* the goal is a small, free, easy and offline usable app (first version only in English)
 
 * multiple choice with 4 answer possibilities
 
