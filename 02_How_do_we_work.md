@@ -8,11 +8,11 @@ We follow a simple Status model for our issues as explained here. Please be care
 
 | Status | Description | Transition
 | --- | --- | --- |
-| STATUS_DRAFT | The ticket is just a draft. It is not ready for development, needs more specification and can only be accepted as ready to go by QuizzDevTeam member. | To STATUS_TODO: The ticket is now defined and ready for estimation and/or development. |
-| STATUS_TODO |  |  |
-| STATUS_IN_PROGRESS |  |  |
-| STATUS_FEEDBACK |  |  |
-| STATUS_BLOCKED |  |  |
+| DRAFT | The ticket is just a draft. It is not ready for development, needs more specification and can only be accepted as ready to go by QuizzDevTeam member. | To STATUS_TODO: The ticket is now defined and ready for estimation and/or development. |
+| TODO |  |  |
+| IN_PROGRESS |  |  |
+| FEEDBACK |  |  |
+| BLOCKED |  |  |
 
 # Git Flow Workflow
 
